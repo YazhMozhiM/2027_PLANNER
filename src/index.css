@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@theme{--color-wine:#641E35;--color-berry:#843B54;--color-pink:#E9B8C7;--color-blush:#F5DDE5;--color-snow:#FFF9F8;--color-rose2:#C98FA3;--font-display:Fraunces,Georgia,serif;--font-sans:"Nunito Sans",system-ui,sans-serif}
+body{@apply font-sans text-wine bg-snow}
+h1,h2,h3{@apply font-display}
+.card{@apply bg-snow/90 backdrop-blur rounded-3xl p-5 border border-pink/60}
+input,select,textarea{@apply bg-white border border-pink rounded-xl px-3 py-2 min-w-0}
+.btn{@apply bg-wine text-snow rounded-xl px-4 py-2 font-bold cursor-pointer}
+.soft{@apply bg-blush rounded-xl px-3 py-2 font-semibold cursor-pointer}
+:focus-visible{outline:3px solid #843B54;outline-offset:2px}
+.sky{position:fixed;inset:0;z-index:-1;transition:opacity 3s}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
