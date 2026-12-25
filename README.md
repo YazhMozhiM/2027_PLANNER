@@ -1,4 +1,4 @@
-# 2027: My Year, My Journey (stage 1)
+# 2027: My Year, My Journey 
 ## Run on your laptop
 Install Node.js 22 LTS or newer, then in this folder: `npm install`, `npm run dev`, open the printed link.
 ## Put it online (needed for phone and PWA install)
